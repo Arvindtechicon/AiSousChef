@@ -1,0 +1,6 @@
+{
+  "name": "ChefAI: Smart Recipe Generator",
+  "description": "AI-powered cooking companion that turns your ingredients into delicious meals with video guides and step-by-step instructions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
